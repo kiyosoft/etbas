@@ -6,6 +6,9 @@ import podium from '../images/podium.jpg?photo'
 import p1 from '../images/p1.jpg?photo'
 import audience from '../images/audience.jpg?photo'
 import p2 from '../images/p2.jpg?photo'
+import lectern from '../images/lectern.jpg?photo'
+import mouSigning from '../images/mou-signing.jpg?photo'
+import mouHandshake from '../images/mou-handshake.jpg?photo'
 import round from '../images/round.jpg?photo'
 
 /** Photos in viewer order. Alt text is the English translation key. */
@@ -18,6 +21,9 @@ export const PHOTOS = [
   { id: 'p1', image: p1, alt: 'A speaker addresses the launch audience' },
   { id: 'audience', image: audience, alt: 'Guests in the front row listen to the addresses' },
   { id: 'p2', image: p2, alt: 'A speaker holds a press microphone during the launch' },
+  { id: 'lectern', image: lectern, alt: 'A speaker addresses the ETBAS launch from the lectern, beside a row of press microphones' },
+  { id: 'mou-signing', image: mouSigning, alt: 'Representatives of ETBAS and the Somaliland Banking Association hold up their memorandum of understanding at the signing ceremony' },
+  { id: 'mou-handshake', image: mouHandshake, alt: 'Representatives of the Somaliland Banking Association and ETBAS shake hands at the signing of their memorandum of understanding' },
   { id: 'round', image: round, alt: 'Business and institutional representatives in discussion around a long table' },
 ]
 

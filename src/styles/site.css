@@ -154,8 +154,8 @@ background:var(--ground);color:var(--ink);font:400 16px/1.6 "Plus Jakarta Sans V
 .m .gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
 .m .gal img{aspect-ratio:auto;height:clamp(220px,27vw,340px);border-radius:12px}
 .gal button:nth-child(1),.gal button:nth-child(2){grid-column:span 6}
-.gal button:nth-child(3),.gal button:nth-child(5){grid-column:span 3}
-.gal button:nth-child(4){grid-column:span 6}
+.gal button:is(:nth-child(3),:nth-child(5),:nth-child(6),:nth-child(8)){grid-column:span 3}
+.gal button:is(:nth-child(4),:nth-child(7)){grid-column:span 6}
 .state{font-size:clamp(28px,3.3vw,44px);line-height:1.18;letter-spacing:-.03em;font-weight:600;max-width:12em}
 
 /* Vision, forum, membership, leadership */
@@ -188,9 +188,9 @@ background:var(--ground);color:var(--ink);font:400 16px/1.6 "Plus Jakarta Sans V
 @media (max-width:620px){
 .card--pic{flex-direction:column}.card--pic>.ph{width:100%;height:280px;min-height:0}.card--pic>div{padding:26px}
 .m .gal{gap:10px}.m .gal img{height:210px}
-.gal button:nth-child(1),.gal button:nth-child(2),.gal button:nth-child(4){grid-column:span 12}
-.gal button:nth-child(3),.gal button:nth-child(5){grid-column:span 6}
-.gal button:nth-child(4){order:3}
+.gal button:is(:nth-child(1),:nth-child(2),:nth-child(4),:nth-child(7)){grid-column:span 12}
+.gal button:is(:nth-child(3),:nth-child(5),:nth-child(6),:nth-child(8)){grid-column:span 6}
+.gal button:nth-child(4){order:1}.gal button:is(:nth-child(6),:nth-child(8)){order:2}.gal button:nth-child(7){order:3}
 .forum{padding:26px}
 .join__l{grid-template-columns:minmax(0,1fr);gap:0}.join__l li{padding:14px 0}
 .pat__base{opacity:.45}.pat__glow{opacity:.32}.pat__glow--b{opacity:.2}
@@ -302,7 +302,7 @@ html.lock,html.lock body{overflow:hidden}
 .card--pic .h3{font-size:22px!important}
 .bento>.card>svg{flex:none;width:calc(100% + 48px);height:220px;margin:0 -24px 10px;padding:78px;stroke:#fff;background:radial-gradient(circle at 78% 18%,rgba(16,185,129,.55),transparent 62%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2296%22%3E%3Cpath%20d%3D%22M-24-24H24V24H-24Z%20M0-34L34%200%200%2034-34%200Z%20M34%200H48M-34%200H-48M0%2034V48M0-34V-48M24%2024L48%2048M-24%2024L-48%2048M24-24L48-48M-24-24L-48-48%22%20transform%3D%22translate%2848%2048%29%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.2%22/%3E%3C/svg%3E") 50% 50%/96px 96px,var(--navy)}
 .gal>button.ph{flex:none;width:76%;scroll-snap-align:center;order:0!important}
-.gal>button.ph:nth-child(3),.gal>button.ph:nth-child(5){width:62%}
+.gal>button.ph:is(:nth-child(3),:nth-child(5),:nth-child(6),:nth-child(8)){width:62%}
 .m .gal img{height:340px}
 .dots{display:flex;justify-content:center;gap:7px;margin-top:18px}
 .dots i{width:7px;height:7px;border-radius:9px;background:currentColor;opacity:.25;transition:width .25s,opacity .25s}

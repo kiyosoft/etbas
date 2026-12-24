@@ -70,6 +70,9 @@ export const GALLERY = [
   { id: 'p1', position: '50% 15%' },
   { id: 'audience', position: '60% 40%' },
   { id: 'p2', position: '50% 15%' },
+  { id: 'lectern', position: '54% 20%' },
+  { id: 'mou-signing', position: '50% 30%' },
+  { id: 'mou-handshake', position: '48% 45%' },
 ]
 
 export const FORUM_PROGRAMME = ['Exhibitions', 'Public-private dialogue', 'B2B meetings', 'Sector visits']
