@@ -19,7 +19,7 @@
     "dev": "vite",
     "font": "node scripts/subset-font.mjs",
     "build": "npm run font && vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node scripts/prerender.mjs",
-    "build:test": "NOINDEX=1 BASE_PATH=/etbas-test/ npm run build",
+    "build:test": "NOINDEX=1 BASE_PATH=/etbas/ npm run build",
     "preview": "vite preview",
     "deploy:test": "npm run build:test && sh scripts/deploy-test.sh"
   }
