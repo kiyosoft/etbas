@@ -1,0 +1,650 @@
+{
+  "ETBAS | Ethiopian Trade and Business Association in Somaliland": {
+    "am": "ETBAS | በሶማሊላንድ የኢትዮጵያ የንግድና የቢዝነስ ማኅበር",
+    "so": "ETBAS | Ururka Ganacsiga iyo Shirkadaha Itoobiya ee Somaliland"
+  },
+  "ETBAS, Ethiopian Trade and Business Association in Somaliland": {
+    "am": "ETBAS፣ በሶማሊላንድ የኢትዮጵያ የንግድና የቢዝነስ ማኅበር",
+    "so": "ETBAS, Ururka Ganacsiga iyo Shirkadaha Itoobiya ee Somaliland"
+  },
+  "Main": {
+    "am": "ዋና",
+    "so": "Ugu weyn"
+  },
+  "Language": {
+    "am": "ቋንቋ",
+    "so": "Luqadda"
+  },
+  "Solutions": {
+    "am": "አገልግሎቶች",
+    "so": "Adeegyada"
+  },
+  "Industries": {
+    "am": "ዘርፎች",
+    "so": "Waaxaha"
+  },
+  "Case Studies": {
+    "am": "ሥራዎቻችን",
+    "so": "Hawlahayaga"
+  },
+  "Company": {
+    "am": "ስለ እኛ",
+    "so": "Nagu saabsan"
+  },
+  "Investors": {
+    "am": "ባለሀብቶች",
+    "so": "Maalgashadayaasha"
+  },
+  "Contact Sales": {
+    "am": "ያግኙን",
+    "so": "Nala soo xidhiidh"
+  },
+  "Menu": {
+    "am": "ማውጫ",
+    "so": "Liiska"
+  },
+  "Close": {
+    "am": "ዝጋ",
+    "so": "Xidh"
+  },
+  "Cross-border trade infrastructure": {
+    "am": "ድንበር የማይገድበው ንግድ",
+    "so": "Ganacsi aan xuduud ku xidhnayn"
+  },
+  "Grow across the border with partners you trust": {
+    "am": "ከታማኝ አጋሮች ጋር ንግድዎን ከድንበር ባሻገር ያሳድጉ",
+    "so": "Ganacsigaaga xuduudda gudbi, helna shuraako lagu kalsoonaan karo"
+  },
+  "ETBAS is the business membership association for Ethiopian and Somaliland enterprises. We connect companies, facilitate trade and give the private sector one voice in both markets.": {
+    "am": "ETBAS የኢትዮጵያና የሶማሊላንድ ነጋዴዎችን በአባልነት ያሰባሰበ የንግድ ማኅበር ነው። ድርጅቶችን እናገናኛለን፣ የንግድ ሥራን እናቀላጥፋለን፣ የነጋዴውን ድምፅ በሁለቱም ገበያዎች እናሰማለን።",
+    "so": "ETBAS waa urur ay ku midaysan yihiin ganacsatada Itoobiya iyo Somaliland. Shirkadaha waanu isu keennaa, ganacsiga waanu fududaynaa, codka ganacsatadana waxaanu gaadhsiinnaa labada suuqba."
+  },
+  "Schedule a Briefing": {
+    "am": "ቀጠሮ ይያዙ",
+    "so": "Ballan nala samayso"
+  },
+  "Explore Case Studies": {
+    "am": "ሥራዎቻችንን ይመልከቱ",
+    "so": "Eeg hawlahayaga"
+  },
+  "Trade corridor": {
+    "am": "የንግድ መስመር",
+    "so": "Jidka ganacsiga"
+  },
+  "Schematic, not to scale": {
+    "am": "መስመሩን ለማሳየት ብቻ",
+    "so": "Tusaale ahaan oo keliya"
+  },
+  "Schematic route from Addis Ababa through Dire Dawa, Jijiga and Hargeisa to the port of Berbera": {
+    "am": "ከአዲስ አበባ በድሬዳዋ፣ በጅግጅጋና በሃርጌሳ በኩል እስከ በርበራ ወደብ ያለው መስመር ንድፍ",
+    "so": "Jaantuska marinka ka bilaabma Addis Ababa, mara Diridhaba, Jigjiga iyo Hargeysa, kuna dhammaada dekedda Berbera"
+  },
+  "Addis Ababa": {
+    "am": "አዲስ አበባ",
+    "so": "Addis Ababa"
+  },
+  "Hargeisa": {
+    "am": "ሃርጌሳ",
+    "so": "Hargeysa"
+  },
+  "Dire Dawa": {
+    "am": "ድሬዳዋ",
+    "so": "Diridhaba"
+  },
+  "Jijiga": {
+    "am": "ጅግጅጋ",
+    "so": "Jigjiga"
+  },
+  "Berbera": {
+    "am": "በርበራ",
+    "so": "Berbera"
+  },
+  "Choose an industry": {
+    "am": "ዘርፍ ይምረጡ",
+    "so": "Dooro waax"
+  },
+  "Logistics": {
+    "am": "ሎጂስቲክስ",
+    "so": "Saadka"
+  },
+  "Agriculture": {
+    "am": "ግብርና",
+    "so": "Beeraha"
+  },
+  "Construction": {
+    "am": "ግንባታ",
+    "so": "Dhismaha"
+  },
+  "Tourism": {
+    "am": "ቱሪዝም",
+    "so": "Dalxiiska"
+  },
+  "Energy": {
+    "am": "ኢነርጂ",
+    "so": "Tamarta"
+  },
+  "Technology": {
+    "am": "ቴክኖሎጂ",
+    "so": "Tiknoolajiyada"
+  },
+  "Logistics and transport": {
+    "am": "ሎጂስቲክስና ትራንስፖርት",
+    "so": "Saadka iyo gaadiidka"
+  },
+  "Agriculture and livestock": {
+    "am": "ግብርናና የእንስሳት ሀብት",
+    "so": "Beeraha iyo xoolaha nool"
+  },
+  "Construction and real estate": {
+    "am": "ግንባታና ሪል እስቴት",
+    "so": "Dhismaha iyo hantida maguurtada ah"
+  },
+  "Tourism and hospitality": {
+    "am": "ቱሪዝምና መስተንግዶ",
+    "so": "Dalxiiska iyo martigelinta"
+  },
+  "Energy and infrastructure": {
+    "am": "ኢነርጂና መሠረተ ልማት",
+    "so": "Tamarta iyo kaabayaasha"
+  },
+  "Technology and digital services": {
+    "am": "ቴክኖሎጂና ዲጂታል አገልግሎቶች",
+    "so": "Tiknoolajiyada iyo adeegyada dhijitaalka ah"
+  },
+  "Freight, corridor services, warehousing and supply chain.": {
+    "am": "የዕቃ ማጓጓዣ፣ የመስመር አገልግሎት፣ መጋዘንና የሸቀጥ አቅርቦት።",
+    "so": "Xamuul qaadista, adeegyada jidka, bakhaarrada iyo sahayda alaabta."
+  },
+  "Livestock, food supply chains, processing, cold chain and inputs.": {
+    "am": "የቁም እንስሳት፣ የምግብ አቅርቦት፣ ምርት ማቀነባበር፣ አቀዝቅዞ ማቆየትና የእርሻ ግብዓቶች።",
+    "so": "Xoolaha nool, sahayda cuntada, warshadaynta, qaboojinta iyo agabka beeraha."
+  },
+  "Building materials, contractors, property and infrastructure.": {
+    "am": "የግንባታ ዕቃዎች፣ ተቋራጮች፣ ንብረትና መሠረተ ልማት።",
+    "so": "Agabka dhismaha, qandaraaslayaasha, hantida iyo kaabayaasha."
+  },
+  "Business travel, accommodation and destination services.": {
+    "am": "የሥራ ጉዞ፣ ማረፊያና የጎብኚዎች አገልግሎት።",
+    "so": "Socdaalka ganacsiga, hoyga iyo adeegyada booqdayaasha."
+  },
+  "Power, utilities, transport infrastructure and related services.": {
+    "am": "ኤሌክትሪክ፣ ውሃና መሰል አገልግሎቶች፣ መንገድና የትራንስፖርት አውታር።",
+    "so": "Korontada, biyaha iyo adeegyada la midka ah, waddooyinka iyo gaadiidka."
+  },
+  "Fintech, ICT, digital platforms and professional services.": {
+    "am": "የዲጂታል ክፍያ፣ የኢንፎርሜሽን ቴክኖሎጂ፣ የኦንላይን አገልግሎቶችና የሙያ ምክር።",
+    "so": "Lacagaha dhijitaalka ah, tiknoolajiyada xogta, adeegyada onlaynka ah iyo adeegyada xirfadlayaasha."
+  },
+  "Institutional engagement and key figures": {
+    "am": "ተቋማዊ ግንኙነትና ዋና ዋና ቁጥሮች",
+    "so": "Xidhiidhka hay'adaha iyo tirooyinka muhiimka ah"
+  },
+  "Institutional engagement includes": {
+    "am": "ግንኙነት ካለን ተቋማት መካከል",
+    "so": "Cidda aanu xidhiidhka la leenahay waxaa ka mid ah"
+  },
+  "Ethiopian Chamber of Commerce and Sectoral Associations": {
+    "am": "የኢትዮጵያ የንግድና የዘርፍ ማኅበራት ምክር ቤት",
+    "so": "Rugta Ganacsiga iyo Ururrada Waaxaha ee Itoobiya"
+  },
+  "Somaliland Ministry of Trade and Tourism": {
+    "am": "የሶማሊላንድ የንግድና ቱሪዝም ሚኒስቴር",
+    "so": "Wasaaradda Ganacsiga iyo Dalxiiska Somaliland"
+  },
+  "Business and logistics stakeholders": {
+    "am": "በንግድና በማጓጓዣ ዘርፍ የተሰማሩ አካላት",
+    "so": "Dadka iyo shirkadaha ku hawlan ganacsiga iyo gaadiidka"
+  },
+  "Connected markets": {
+    "am": "የምናገናኛቸው ገበያዎች",
+    "so": "Suuqyada aanu isku xidhno"
+  },
+  "Ethiopia and Somaliland": {
+    "am": "ኢትዮጵያና ሶማሊላንድ",
+    "so": "Itoobiya iyo Somaliland"
+  },
+  "Core services": {
+    "am": "ዋና ዋና አገልግሎቶቻችን",
+    "so": "Adeegyadayada ugu waaweyn"
+  },
+  "From facilitation to advocacy": {
+    "am": "ንግድን ከማቀላጠፍ የነጋዴውን ድምፅ እስከ ማሰማት",
+    "so": "Fududaynta ganacsiga ilaa gudbinta codka ganacsatada"
+  },
+  "Priority sectors": {
+    "am": "ትኩረት የምንሰጣቸው ዘርፎች",
+    "so": "Waaxaha aanu diiradda saarno"
+  },
+  "Selected for regional potential": {
+    "am": "በአካባቢው ሰፊ ዕድል ስላላቸው የተመረጡ",
+    "so": "Loo doortay fursadaha ay gobolka ka leeyihiin"
+  },
+  "Languages": {
+    "am": "ቋንቋዎች",
+    "so": "Luqado"
+  },
+  "English, Amharic and Somali": {
+    "am": "እንግሊዝኛ፣ አማርኛና ሶማሊኛ",
+    "so": "Ingiriisi, Amxaari iyo Soomaali"
+  },
+  "Formal address during the official launch in Hargeisa": {
+    "am": "በሃርጌሳ በተካሄደው ይፋዊ የምሥረታ ሥነ ሥርዓት ላይ የተደረገ ንግግር",
+    "so": "Khudbad rasmi ah oo laga jeediyay daahfurka rasmiga ah ee Hargeysa"
+  },
+  "Connecting businesses, building prosperity": {
+    "am": "ነጋዴዎችን በማገናኘት ለጋራ ብልጽግና",
+    "so": "Ganacsatada oo la isku xidho, barwaaqana la gaadho"
+  },
+  "ETBAS was established to strengthen commercial relationships between Ethiopian and Somaliland enterprises. It gives members a platform for networking, trade facilitation and private-sector dialogue.": {
+    "am": "ETBAS የተቋቋመው የኢትዮጵያና የሶማሊላንድ ነጋዴዎች ይበልጥ ተቀራርበው እንዲሠሩ ለማገዝ ነው። አባላት እርስ በርስ የሚተዋወቁበት፣ ሥራቸውን የሚያቀላጥፉበትና በጋራ ጉዳዮቻቸው ላይ የሚመካከሩበት መድረክ ነው።",
+    "so": "ETBAS waxaa loo aasaasay in ganacsatada Itoobiya iyo Somaliland si dhow u wada shaqeeyaan. Waa goob ay xubnuhu isku bartaan, ganacsigooda ku fududaystaan, kagana tashadaan arrimaha ay wadaagaan."
+  },
+  "Our vision": {
+    "am": "ራዕያችን",
+    "so": "Hiigsigayaga"
+  },
+  "A trusted institutional bridge for Ethiopian-Somaliland trade, investment and cooperation.": {
+    "am": "በኢትዮጵያና በሶማሊላንድ መካከል ንግድ፣ ኢንቨስትመንትና ትብብር እንዲጎለብት ሁሉም የሚተማመንበት አገናኝ ተቋም መሆን።",
+    "so": "Inaanu noqonno hay'ad la isku halleeyo oo isu keenta Itoobiya iyo Somaliland xagga ganacsiga, maalgashiga iyo iskaashiga."
+  },
+  "Our mission": {
+    "am": "ተልዕኳችን",
+    "so": "Ujeeddadayada"
+  },
+  "Connect businesses, facilitate trade, promote partnerships and advocate for efficient cross-border commerce.": {
+    "am": "ነጋዴዎችን ማገናኘት፣ የንግድ ሥራን ማቀላጠፍ፣ አጋርነትን ማበረታታትና ድንበር ተሻጋሪ ንግድ ያለ ውጣ ውረድ እንዲካሄድ መሥራት።",
+    "so": "Inaanu ganacsatada isu keenno, ganacsiga fududayno, iskaashiga dhiirrigelinno, uguna ololayno in ganacsiga xuduuddu si hawl yar u socdo."
+  },
+  "Our values": {
+    "am": "እሴቶቻችን",
+    "so": "Mabaadi'dayada"
+  },
+  "Integrity and transparency": {
+    "am": "ሐቀኝነትና ግልጽነት",
+    "so": "Daacadnimo iyo daahfurnaan"
+  },
+  "Partnership and mutual benefit": {
+    "am": "ሁሉንም የሚጠቅም አጋርነት",
+    "so": "Iskaashi cid walba u faa'iido leh"
+  },
+  "Professionalism and accountability": {
+    "am": "ሙያዊ ብቃትና ኃላፊነት",
+    "so": "Xirfad iyo masuuliyad"
+  },
+  "Practical service to members": {
+    "am": "ለአባላት የሚጠቅም ተጨባጭ አገልግሎት",
+    "so": "Adeeg wax ku ool ah oo xubnaha loo qabto"
+  },
+  "Five services that move trade forward": {
+    "am": "ንግድዎን የሚያግዙ አምስት አገልግሎቶች",
+    "so": "Shan adeeg oo ganacsigaaga hore u wada"
+  },
+  "Each one removes a practical obstacle between your business and the market next door.": {
+    "am": "እያንዳንዱ አገልግሎት ወደ ጎረቤት ገበያ ለመግባት የሚገጥምዎትን አንድ እንቅፋት ያቃልላል።",
+    "so": "Adeeg kastaa wuxuu kaa fududeeyaa caqabad kaa hor taagan suuqa deriska."
+  },
+  "Business matchmaking": {
+    "am": "የንግድ አጋር ማፈላለግ",
+    "so": "Raadinta shuraako ganacsi"
+  },
+  "Introductions, business meetings, sector visits and commercial referrals across both markets.": {
+    "am": "በሁለቱም ገበያዎች ከትክክለኛ ሰዎች ጋር እናስተዋውቅዎታለን፤ የሥራ ስብሰባዎችንና ጉብኝቶችን እናመቻቻለን፣ የንግድ ዕድሎችንም እንጠቁማለን።",
+    "so": "Labada suuqba waxaanu kugu baraynaa dadka ku habboon, kuu diyaarinaynaa kulamo iyo booqashooyin, kuuna tilmaamaynaa fursado ganacsi."
+  },
+  "Learn more": {
+    "am": "ተጨማሪ ይወቁ",
+    "so": "Wax badan ka ogow"
+  },
+  "Trade facilitation": {
+    "am": "የንግድ ሥራን ማቀላጠፍ",
+    "so": "Fududaynta ganacsiga"
+  },
+  "We identify operational trade barriers and support constructive engagement with the relevant authorities.": {
+    "am": "ነጋዴውን በሥራው ላይ የሚያጋጥሙትን ችግሮች እንለያለን፤ ከሚመለከታቸው የመንግሥት አካላት ጋር ተነጋግሮ መፍትሔ እንዲፈለግም እናግዛለን።",
+    "so": "Waxaanu ogaanaa dhibaatooyinka ganacsatada shaqada kaga yimaadda, waxaananu gacan ka geysannaa in xal looga raadiyo masuuliyiinta ay khusayso."
+  },
+  "Berbera corridor connectivity": {
+    "am": "የበርበራ መስመርን ማቀላጠፍ",
+    "so": "Ka faa'iidaysiga marinka Berbera"
+  },
+  "Promoting corridor services and dialogue on freight, transit, warehousing and logistics efficiency.": {
+    "am": "በበርበራ መስመር ያሉ አገልግሎቶችን እናስተዋውቃለን፤ ዕቃ በፍጥነትና በቀላሉ እንዲጓጓዝ፣ እንዲተላለፍና እንዲከማች ምክክር እንዲደረግ እናበረታታለን።",
+    "so": "Waxaanu dadka barnaa adeegyada marinka, waxaananu dhiirrigelinnaa wadatashi ku saabsan sidii alaabta si fudud loogu qaadi lahaa, loo gudbin lahaa, loona kaydin lahaa."
+  },
+  "Market intelligence": {
+    "am": "የገበያ መረጃ",
+    "so": "Xogta suuqa"
+  },
+  "Relevant trade opportunities, sector developments and regulatory information, shared with members.": {
+    "am": "ለሥራዎ የሚጠቅሙ የንግድ ዕድሎችን፣ በዘርፉ ያሉ አዳዲስ ነገሮችንና የሕግ መረጃዎችን ለአባላት እናደርሳለን።",
+    "so": "Xubnaha waxaanu la wadaagnaa fursadaha ganacsi ee ay ka faa'iidaysan karaan, wararka waaxaha iyo xeerarka khuseeya."
+  },
+  "Advocacy and dialogue": {
+    "am": "የነጋዴውን ድምፅ ማሰማት",
+    "so": "Gudbinta codka ganacsatada"
+  },
+  "Common business concerns, taken to chambers, regulators and development partners.": {
+    "am": "የነጋዴዎችን የጋራ ችግሮች ለንግድ ምክር ቤቶች፣ ለመንግሥት አካላትና ለልማት ድርጅቶች እናቀርባለን።",
+    "so": "Dhibaatooyinka ay ganacsatadu wadaagaan waxaanu u gudbinnaa rugaha ganacsiga, hay'adaha dawladda iyo hay'adaha horumarinta."
+  },
+  "Featured case study": {
+    "am": "ከሥራዎቻችን አንዱ",
+    "so": "Mid ka mid ah hawlahayaga"
+  },
+  "Two business communities in one room": {
+    "am": "ሁለቱ የንግድ ማኅበረሰቦች የተገናኙበት ዕለት",
+    "so": "Maalintii ay kulmeen ganacsatada labada dhinac"
+  },
+  "ETBAS opened in Hargeisa with a ribbon cutting, formal addresses and press engagement before a room of invited guests.": {
+    "am": "ETBAS በሃርጌሳ በይፋ ሥራ ጀመረ። በዕለቱ ሪባን ተቆርጧል፣ ንግግሮች ተደርገዋል፣ ለጋዜጠኞችም መግለጫ ተሰጥቷል፤ ተጋባዥ እንግዶችም ተገኝተዋል።",
+    "so": "ETBAS ayaa si rasmi ah looga furay Hargeysa. Xadhigga ayaa laga jaray, khudbado ayaa laga jeediyay, saxaafaddana waa lala hadlay, iyadoo ay joogeen marti sharaf."
+  },
+  "Stronger trade.": {
+    "am": "ንግድ ይጠንክር።",
+    "so": "Ganacsi kobca."
+  },
+  "Stronger partnerships.": {
+    "am": "አጋርነት ይጎልብት።",
+    "so": "Iskaashi adag."
+  },
+  "Shared prosperity.": {
+    "am": "ብልጽግና የጋራ ይሁን።",
+    "so": "Barwaaqo la wadaago."
+  },
+  "3 September 2026": {
+    "am": "ሴፕቴምበር 3 ቀን 2026",
+    "so": "3 Sebtembar 2026"
+  },
+  "Official launch, Serene Sarovar Premiere, Hargeisa": {
+    "am": "ይፋዊ ምሥረታ፣ Serene Sarovar Premiere፣ ሃርጌሳ",
+    "so": "Daahfurka rasmiga ah, Serene Sarovar Premiere, Hargeysa"
+  },
+  "Watch the launch highlights": {
+    "am": "የምሥረታውን ዋና ዋና ክንውኖች ይመልከቱ",
+    "so": "Daawo muuqaallada daahfurka"
+  },
+  "Flagship initiative": {
+    "am": "ትልቁ ዝግጅታችን",
+    "so": "Munaasabaddayada ugu weyn"
+  },
+  "First Ethiopia-Somaliland Trade & Business Forum": {
+    "am": "የመጀመሪያው የኢትዮጵያ-ሶማሊላንድ የንግድና ቢዝነስ ፎረም",
+    "so": "Madasha Koowaad ee Ganacsiga Itoobiya iyo Somaliland"
+  },
+  "Companies, investors and public institutions from both markets, brought together to meet, exhibit and agree on next steps.": {
+    "am": "የሁለቱም ወገን ኩባንያዎች፣ ባለሀብቶችና የመንግሥት ተቋማት የሚገናኙበት፣ ምርትና አገልግሎታቸውን የሚያስተዋውቁበትና ቀጣይ ሥራዎችን በጋራ የሚወስኑበት መድረክ።",
+    "so": "Shirkadaha, maalgashadayaasha iyo hay'adaha dawladda ee labada dhinac oo kulmaya si ay isku bartaan, wax u soo bandhigaan, ugana heshiiyaan waxa xiga."
+  },
+  "Ask About the Forum": {
+    "am": "ስለ ፎረሙ ይጠይቁ",
+    "so": "Wax ka weydii madasha"
+  },
+  "Date to be announced": {
+    "am": "ቀኑን ወደፊት እናሳውቃለን",
+    "so": "Taariikhda dib ayaanu ka sheegi doonnaa"
+  },
+  "Addis Ababa, Ethiopia": {
+    "am": "አዲስ አበባ፣ ኢትዮጵያ",
+    "so": "Addis Ababa, Itoobiya"
+  },
+  "Exhibitions": {
+    "am": "ዐውደ ርዕዮች",
+    "so": "Bandhigyo"
+  },
+  "Public-private dialogue": {
+    "am": "የመንግሥትና የነጋዴዎች ምክክር",
+    "so": "Wadatashiga dawladda iyo ganacsatada"
+  },
+  "B2B meetings": {
+    "am": "በነጋዴዎች መካከል የሚደረጉ ስብሰባዎች",
+    "so": "Kulamada ganacsatada dhexdooda"
+  },
+  "Sector visits": {
+    "am": "የሥራ ቦታ ጉብኝቶች",
+    "so": "Booqashooyinka goobaha shaqada"
+  },
+  "Built around its members": {
+    "am": "ለአባላቱ የቆመ ማኅበር",
+    "so": "Urur xubnihiisa u taagan"
+  },
+  "Member registration and profiling": {
+    "am": "አባላትን መመዝገብና ሥራቸውን ማስተዋወቂያ መረጃ ማዘጋጀት",
+    "so": "Diiwaangelinta xubnaha iyo diyaarinta xogtooda"
+  },
+  "B2B appointments and commercial leads": {
+    "am": "ከነጋዴዎች ጋር ቀጠሮ ማመቻቸትና የንግድ ዕድሎችን መጠቆም",
+    "so": "Ballamo ganacsato iyo fursado ganacsi"
+  },
+  "Sector consultations and networking": {
+    "am": "በየዘርፉ መመካከርና መተዋወቅ",
+    "so": "Wadatashi iyo isbarasho waax kasta"
+  },
+  "Trade and logistics information": {
+    "am": "ስለ ንግድና ዕቃ ማጓጓዝ መረጃ",
+    "so": "Xogta ganacsiga iyo gaadiidka"
+  },
+  "Apply for membership": {
+    "am": "አባል ይሁኑ",
+    "so": "Xubin noqo"
+  },
+  "Seven short questions, one at a time. Prefer to write?": {
+    "am": "ሰባት አጫጭር ጥያቄዎችን ይመልሱ። ቅጹ በእንግሊዝኛ ነው። በኢሜይል ሊጽፉልን ከፈለጉ፦",
+    "so": "Ka jawaab toddoba su'aalood oo kooban. Foomku waa Ingiriisi. Haddii aad iimayl doorbidayso, noogu soo qor:"
+  },
+  "Membership Application": {
+    "am": "የአባልነት ማመልከቻ",
+    "so": "Codsiga xubinnimada"
+  },
+  "Governance you can check": {
+    "am": "በግልጽነት የሚመራ ማኅበር",
+    "so": "Urur si daahfuran loo maamulo"
+  },
+  "ETBAS is developing governance and member-service arrangements that support transparent representation, coordination and accountable operations.": {
+    "am": "ETBAS አባላቱን በግልጽነት የሚወክል፣ ሥራውን አቀናጅቶ የሚያከናውንና ለሥራው ተጠያቂ የሚሆን ማኅበር እንዲሆን የአስተዳደርና የአባላት አገልግሎት አሠራሩን እያደራጀ ነው።",
+    "so": "ETBAS waxay hadda dejinaysaa habkii loo maamuli lahaa iyo sidii xubnaha loogu adeegi lahaa, si ay ugu matasho daahfurnaan, hawsheedana u noqoto mid nidaamsan oo lagala xisaabtami karo."
+  },
+  "Verified before published": {
+    "am": "ሳናረጋግጥ አናወጣም",
+    "so": "Wax aan la hubin ma daabacno"
+  },
+  "Registration details, biographies and endorsements appear only after official confirmation.": {
+    "am": "የምዝገባ መረጃ፣ የግለሰቦች ታሪክም ሆነ የድጋፍ መግለጫ የምናወጣው በይፋ ከተረጋገጠ በኋላ ብቻ ነው።",
+    "so": "Xogta diiwaangelinta, taariikhda shakhsiyaadka iyo hadallada taageerada waxaanu daabacnaa oo keliya marka si rasmi ah loo xaqiijiyo."
+  },
+  "Private by default": {
+    "am": "መረጃዎ በሚስጥር ይያዛል",
+    "so": "Xogtaadu waa sir"
+  },
+  "Applications are stored securely. Nothing enters the public directory without your explicit permission.": {
+    "am": "ማመልከቻዎን በጥንቃቄ እናስቀምጣለን። እርስዎ በግልጽ ካልፈቀዱ በስተቀር ምንም መረጃ ለሕዝብ በሚታየው የአባላት ዝርዝር ውስጥ አይገባም።",
+    "so": "Codsigaaga si ammaan ah ayaanu u kaydinnaa. Waxba kama gelinno liiska dadweynuhu arko haddii aanad si cad noogu oggolaan."
+  },
+  "Professionally reviewed": {
+    "am": "በባለሙያ የታየ",
+    "so": "Xirfadlayaal ayaa hubiya"
+  },
+  "Legal, customs, tax and investment guidance is checked by qualified local professionals first.": {
+    "am": "ስለ ሕግ፣ ጉምሩክ፣ ግብርና ኢንቨስትመንት የምንሰጠውን መረጃ በቅድሚያ ብቃት ያላቸው የአገር ውስጥ ባለሙያዎች ያዩታል።",
+    "so": "Talooyinka sharciga, kastamka, cashuuraha iyo maalgashiga waxaa marka hore eega xirfadlayaal aqoon leh oo dalka jooga."
+  },
+  "Video of the President speaking at the launch lectern": {
+    "am": "ፕሬዚዳንቱ በምሥረታው መድረክ ላይ ሲናገሩ የሚያሳይ ቪዲዮ",
+    "so": "Muuqaalka madaxweynaha oo ka hadlaya munaasabadda daahfurka"
+  },
+  "Mr. Zewetir Amakel Tadesse": {
+    "am": "Mr. Zewetir Amakel Tadesse",
+    "so": "Mudane Zewetir Amakel Tadesse"
+  },
+  "President, ETBAS": {
+    "am": "የETBAS ፕሬዚዳንት",
+    "so": "Madaxweynaha ETBAS"
+  },
+  "Watch his remarks": {
+    "am": "ንግግራቸውን ይመልከቱ",
+    "so": "Daawo khudbaddiisa"
+  },
+  "Regional presence": {
+    "am": "የት ያገኙናል",
+    "so": "Halka aad naga heli karto"
+  },
+  "Ethiopia": {
+    "am": "ኢትዮጵያ",
+    "so": "Itoobiya"
+  },
+  "Somaliland": {
+    "am": "ሶማሊላንድ",
+    "so": "Somaliland"
+  },
+  "or": {
+    "am": "ወይም",
+    "so": "ama"
+  },
+  "Get started": {
+    "am": "ይጀምሩ",
+    "so": "Bilow"
+  },
+  "Plan your next market with us": {
+    "am": "ወደ ቀጣዩ ገበያዎ አብረን እንግባ",
+    "so": "Suuqa xiga aynu wada galno"
+  },
+  "Tell us the sector, the market and the partner you need. We will set up a briefing with the right people.": {
+    "am": "በየትኛው ዘርፍና ገበያ መሥራት እንደሚፈልጉ፣ ምን ዓይነት አጋር እንደሚሹ ይንገሩን። ከሚመለከታቸው ሰዎች ጋር እናገናኝዎታለን።",
+    "so": "Noo sheeg waaxda iyo suuqa aad rabto iyo nooca shuraakada aad raadinayso. Waxaanu kuu ballamin doonnaa dadka ku habboon."
+  },
+  "Language and region": {
+    "am": "ቋንቋ",
+    "so": "Luqadda"
+  },
+  "Matchmaking": {
+    "am": "አጋር ማፈላለግ",
+    "so": "Raadinta shuraakada"
+  },
+  "Berbera corridor": {
+    "am": "የበርበራ መስመር",
+    "so": "Marinka Berbera"
+  },
+  "Advocacy": {
+    "am": "የነጋዴውን ድምፅ ማሰማት",
+    "so": "Codka ganacsatada"
+  },
+  "Who we are": {
+    "am": "ማን ነን",
+    "so": "Yaan nahay"
+  },
+  "Governance": {
+    "am": "አስተዳደር",
+    "so": "Maamulka"
+  },
+  "Membership": {
+    "am": "አባልነት",
+    "so": "Xubinnimada"
+  },
+  "Case studies": {
+    "am": "ሥራዎቻችን",
+    "so": "Hawlahayaga"
+  },
+  "Contact": {
+    "am": "ያግኙን",
+    "so": "Nala soo xidhiidh"
+  },
+  "Investor relations": {
+    "am": "ለባለሀብቶች",
+    "so": "Maalgashadayaasha"
+  },
+  "Trade and business forum": {
+    "am": "የንግድና ቢዝነስ ፎረም",
+    "so": "Madasha ganacsiga"
+  },
+  "Request a briefing": {
+    "am": "ማብራሪያ ይጠይቁ",
+    "so": "Faahfaahin nala soo weydii"
+  },
+  "Legal and compliance": {
+    "am": "ሕጋዊ ጉዳዮች",
+    "so": "Arrimaha sharciga"
+  },
+  "Privacy policy": {
+    "am": "የግል መረጃ አጠባበቅ",
+    "so": "Ilaalinta xogtaada"
+  },
+  "Terms of use": {
+    "am": "የአጠቃቀም ደንቦች",
+    "so": "Shuruudaha isticmaalka"
+  },
+  "Publication rules": {
+    "am": "መረጃ የምናወጣበት ደንብ",
+    "so": "Xeerka daabacaadda"
+  },
+  "© 2026 ETBAS. All rights reserved.": {
+    "am": "© 2026 ETBAS። መብቱ በሕግ የተጠበቀ ነው።",
+    "so": "© 2026 ETBAS. Dhammaan xuquuqdu way dhowran yihiin."
+  },
+  "Photos: HIR Media": {
+    "am": "ፎቶዎች፦ HIR Media",
+    "so": "Sawirrada: HIR Media"
+  },
+  "Previous": {
+    "am": "ቀዳሚ",
+    "so": "Hore"
+  },
+  "Next": {
+    "am": "ቀጣይ",
+    "so": "Xiga"
+  },
+  "Video": {
+    "am": "ቪዲዮ",
+    "so": "Muuqaal"
+  },
+  "Enlarge photo": {
+    "am": "ፎቶውን አሳድግ",
+    "so": "Weynee sawirka"
+  },
+  "{n} of {m}": {
+    "am": "{n} ከ{m}",
+    "so": "{n} ka mid ah {m}"
+  },
+  "A speaker at the lectern addresses a full room in front of the ETBAS launch backdrop": {
+    "am": "ተናጋሪ በETBAS የምሥረታ ሰሌዳ ፊት ለሞላ አዳራሽ ንግግር ሲያደርጉ",
+    "so": "Khudbad-jeediye la hadlaya hool buuxa, kana hor taagan sabuuradda daahfurka ETBAS"
+  },
+  "Two guests shake hands on arrival at the ETBAS launch": {
+    "am": "ሁለት እንግዶች ወደ ETBAS ምሥረታ ሲደርሱ ሲጨባበጡ",
+    "so": "Laba marti ah oo is gacan qaadaya markay yimaaddeen daahfurka ETBAS"
+  },
+  "Guests cut a long red ribbon together at the official launch of ETBAS in Hargeisa": {
+    "am": "እንግዶች በሃርጌሳ በETBAS ይፋዊ ምሥረታ ላይ ረጅም ቀይ ሪባን በጋራ ሲቆርጡ",
+    "so": "Marti wada jaraysa xadhig cas oo dheer munaasabadda daahfurka rasmiga ah ee ETBAS ee Hargeysa"
+  },
+  "The launch hall seen from behind the cameras, with a speaker on stage": {
+    "am": "የምሥረታው አዳራሽ ከካሜራዎች ጀርባ ሲታይ፣ ተናጋሪ በመድረክ ላይ",
+    "so": "Hoolka daahfurka oo laga arko kaamirooyinka gadaashooda, iyadoo khudbad-jeediye masraxa saaran yahay"
+  },
+  "A speaker faces the audience from behind a row of press microphones": {
+    "am": "ተናጋሪ ከተደረደሩ የጋዜጠኞች ማይክሮፎኖች ጀርባ ሆነው ከታዳሚው ፊት",
+    "so": "Khudbad-jeediye dhagaystayaasha ka soo hor jeeda, kana dambeeya saf makarafoonno saxaafadeed ah"
+  },
+  "A speaker addresses the launch audience": {
+    "am": "ተናጋሪ ለምሥረታው ታዳሚዎች ንግግር ሲያደርጉ",
+    "so": "Khudbad-jeediye la hadlaya ka qaybgalayaasha daahfurka"
+  },
+  "Guests in the front row listen to the addresses": {
+    "am": "በፊት ረድፍ ያሉ እንግዶች ንግግሮቹን ሲያዳምጡ",
+    "so": "Martida safka hore oo dhagaysanaysa khudbadaha"
+  },
+  "A speaker holds a press microphone during the launch": {
+    "am": "ተናጋሪ በምሥረታው ላይ የጋዜጠኛ ማይክሮፎን ይዘው",
+    "so": "Khudbad-jeediye haya makarafoon saxaafadeed intii daahfurku socday"
+  },
+  "Business and institutional representatives in discussion around a long table": {
+    "am": "የንግድና የተቋማት ተወካዮች በረጅም ጠረጴዛ ዙሪያ ሲወያዩ",
+    "so": "Wakiillo ganacsi iyo hay'adeed oo ku wada hadlaya miis dheer hareerihiisa"
+  },
+  "Launch highlights, 3 September 2026": {
+    "am": "የምሥረታው ዋና ዋና ክንውኖች፣ ሴፕቴምበር 3 ቀን 2026",
+    "so": "Muuqaallada daahfurka, 3 Sebtembar 2026"
+  },
+  "Remarks by Mr. Zewetir Amakel Tadesse, President of ETBAS": {
+    "am": "የETBAS ፕሬዚዳንት Mr. Zewetir Amakel Tadesse ንግግር",
+    "so": "Khudbadda Mudane Zewetir Amakel Tadesse, Madaxweynaha ETBAS"
+  }
+}
